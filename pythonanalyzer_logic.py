@@ -14,8 +14,6 @@ import mediapipe as mp
 import numpy as np
 from mediapipe.tasks import python as mp_python
 from mediapipe.tasks.python import vision as mp_vision
-from scipy.spatial.transform import Rotation
-
 
 @dataclass
 class FrameMeasurement:
